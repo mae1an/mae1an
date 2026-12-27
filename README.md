@@ -19,3 +19,5 @@ I upload my projects here — mostly Mac & iPhone apps built with Swift.
 <a href="https://github.com/mae1an/RenaultDiag"><img src="https://raw.githubusercontent.com/mae1an/RenaultDiag/main/ScenicDiag/Assets.xcassets/AppIcon.appiconset/icon.png" width="20" align="center"></a> **[RenaultDiag](https://github.com/mae1an/RenaultDiag)** — an iPhone app to scan every ECU of a Renault and clear dashboard faults over OBD2
 
 🔨 **[Whack-a-Mole](https://github.com/mae1an/whack-a-mole)** — the classic whack-a-mole game, in Python
+
+<a href="https://github.com/mae1an/tare"><img src="https://raw.githubusercontent.com/mae1an/tare/main/docs/logo.png" width="20" align="center"></a> **[Tare](https://github.com/mae1an/tare)** — a Mac app that turns your trackpad into a scale
